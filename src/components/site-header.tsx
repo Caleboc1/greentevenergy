@@ -34,7 +34,7 @@ export default function SiteHeader() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-paper/90 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-line bg-white">
       <div className="container-wide flex h-[72px] items-center justify-between gap-6">
         <Link
           href="/"

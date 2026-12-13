@@ -211,41 +211,41 @@ export default function Home() {
                     sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 90vw"
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent" />
-                  <div className="relative text-cream">
-                    <div className="flex items-start justify-between gap-4">
-                      <span className="font-mono text-xs text-cream/60">
-                        {sector.index}
-                      </span>
-                      <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-cream/25">
-                        <Icon name={sector.icon} className="h-5 w-5 text-lime" />
-                      </span>
-                    </div>
-                    <h3 className="mt-10 font-display text-3xl leading-tight">
-                      {sector.name}
-                    </h3>
-                    <div className="mt-3 flex flex-wrap gap-2">
-                      {sector.sdgs.map((sdg) => (
-                        <span
-                          key={sdg}
-                          className="rounded-full border border-cream/25 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.12em] text-cream/80"
-                        >
-                          {sdg}
-                        </span>
-                      ))}
-                    </div>
-                    <p className="mt-5 text-sm leading-6 text-cream/80">
-                      {sector.summary}
-                    </p>
-                  </div>
-                  <div className="relative mt-8 border-t border-cream/20 pt-4">
-                    <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-cream/60">
-                      What we deliver
-                    </p>
-                    <p className="mt-1 text-sm leading-6 text-cream">
-                      {sector.delivers}
-                    </p>
-                  </div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/70 to-ink/40" />
+                                    <div className="relative text-cream [text-shadow:0_1px_12px_rgba(0,0,0,0.35)]">
+                                      <div className="flex items-start justify-between gap-4">
+                                        <span className="font-mono text-xs font-bold text-cream/80">
+                                          {sector.index}
+                                        </span>
+                                        <span className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-cream/30">
+                                          <Icon name={sector.icon} className="h-5 w-5 text-lime" />
+                                        </span>
+                                      </div>
+                                      <h3 className="mt-10 font-display text-3xl leading-tight font-bold">
+                                        {sector.name}
+                                      </h3>
+                                      <div className="mt-3 flex flex-wrap gap-2">
+                                        {sector.sdgs.map((sdg) => (
+                                          <span
+                                            key={sdg}
+                                            className="rounded-full border border-cream/30 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-cream/90"
+                                          >
+                                            {sdg}
+                                          </span>
+                                        ))}
+                                      </div>
+                                      <p className="mt-5 text-sm font-semibold leading-6 text-cream/90">
+                                        {sector.summary}
+                                      </p>
+                                    </div>
+                                    <div className="relative mt-8 border-t border-cream/25 pt-4">
+                                      <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-cream/70">
+                                        What we deliver
+                                      </p>
+                                      <p className="mt-1 text-sm font-bold leading-6 text-cream">
+                                        {sector.delivers}
+                                      </p>
+                                    </div>
                 </article>
               </Reveal>
             ))}
