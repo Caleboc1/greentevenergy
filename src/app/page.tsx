@@ -245,7 +245,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-white">
+      {/* <section className="bg-white">
         <div className="container-wide py-20 md:py-28">
           <div className="grid gap-12 lg:grid-cols-[1.1fr_.9fr] lg:items-start lg:gap-20">
             <Reveal>
@@ -308,7 +308,7 @@ export default function Home() {
             </span>
           </Reveal>
         </div>
-      </section>
+      </section> */}
 
       <section className="bg-paper-2/40 py-20 md:py-28">
         <div className="container-wide">
