@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Reveal from "@/components/reveal";
 import { Icon } from "@/components/icons";
-import { programmeSteps, sectors, site, systems } from "@/lib/content";
+import { programmeSteps, sectors,sectors1, site, systems } from "@/lib/content";
 
 const partnershipCard = {
   id: "partners",
@@ -190,7 +190,7 @@ export default function Home() {
           </div>
 
           <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {[...sectors, partnershipCard].map((sector, index) => (
+            {[...sectors1, partnershipCard].map((sector, index) => (
               <Reveal key={sector.id} delay={Math.min(index, 5) * 55}>
                 <article className="group relative flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-ink/15 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
                   <Image

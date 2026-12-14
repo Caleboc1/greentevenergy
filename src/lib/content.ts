@@ -72,6 +72,69 @@ export const sectors = [
   },
 ] as const;
 
+export const sectors1 = [
+  {
+    id: "healthcare",
+    index: "01",
+    name: "Healthcare",
+    icon: "clinic" as const,
+    sdgs: ["SDG 3", "SDG 7"],
+    summary:
+      "Clinics, maternity and community health centres need power that keeps vaccines cold, lights treatment rooms and runs diagnostics.",
+    delivers:
+      "Supporting better healthcare delivery and the preservation of life",
+    example: "EM-ONE: reliable, renewable power for 13 Nigerian health centres.",
+  },
+  {
+    id: "agriculture",
+    index: "02",
+    name: "Agriculture",
+    icon: "farm" as const,
+    sdgs: ["SDG 2", "SDG 8"],
+    summary:
+      "Farms and agro-processing need reliable power for irrigation, cold storage, milling and post-harvest losses.",
+    delivers:
+      "Systems sized to pumps, cold storage and processing loads.",
+    example: "Productive capacity that supports food systems and rural livelihoods.",
+  },
+  {
+    id: "education",
+    index: "03",
+    name: "Education",
+    icon: "school" as const,
+    sdgs: ["SDG 4", "SDG 7"],
+    summary:
+      "Schools need light, computing and learning tools after dark, and resilient power throughout the term.",
+    delivers:
+      "Solar and backup power for classrooms, libraries and admin blocks.",
+    example: "Learning environments that stay open when the grid does not.",
+  },
+  {
+    id: "markets",
+    index: "04",
+    name: "Markets & Trade Hubs",
+    icon: "market" as const,
+    sdgs: ["SDG 8", "SDG 9"],
+    summary:
+      "Markets and trade hubs need power for lighting, cold storage, phones and enterprise activity.",
+    delivers:
+      "Modular systems for stalls, storage and shared infrastructure.",
+    example: "Commercial spaces that keep trading through unreliable grid hours.",
+  },
+  {
+    id: "businesses",
+    index: "05",
+    name: "Small Businesses & Productive Enterprises",
+    icon: "store" as const,
+    sdgs: ["SDG 8", "SDG 9"],
+    summary:
+      "Workshops, salons, food businesses and micro-factories need dependable power to grow and compete.",
+    delivers:
+      "Hybrid systems designed around actual appliance loads and payment plans.",
+    example: "A practical path from a single load to a fuller production run.",
+  },
+] as const;
+
 export const programmeSteps = [
   {
     index: "01",
