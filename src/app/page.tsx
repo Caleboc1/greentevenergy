@@ -70,7 +70,7 @@ export default function Home() {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-moss opacity-40" />
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-moss" />
                 </span>
-                Abuja, Nigeria · Clean energy for essential services
+              Clean energy for essential services
               </p>
             </Reveal>
 
@@ -86,21 +86,10 @@ export default function Home() {
             <Reveal delay={140}>
               <p className="mt-7 max-w-xl text-base leading-7 text-muted md:text-lg">
                 Clean energy for the sectors that drive sustainable development
-                — healthcare, farms, schools, markets and small business hubs.
+               Greentev Energy advances access to clean, reliable and sustainable energy for essential services and productive sectors — including healthcare facilities, farms, schools, markets and small business hubs.
               </p>
             </Reveal>
 
-            <Reveal delay={200}>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Link href="/systems" className="btn btn-primary text-base">
-                  Explore our systems
-                  <Icon name="arrow" className="h-4 w-4" />
-                </Link>
-                <Link href="/contact" className="btn btn-ghost text-base">
-                  Talk to an engineer
-                </Link>
-              </div>
-            </Reveal>
 
             <Reveal delay={240}>
               <p className="mt-6 font-display text-xl italic text-moss">
