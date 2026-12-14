@@ -29,7 +29,7 @@ export default function SiteFooter() {
               Let&apos;s power what matters.
             </h2>
             <p className="mt-5 max-w-xl text-base leading-7 text-cream/70">
-              Tell us about the space you need to power, or the partnership you
+              Tell us about the sector you need to power, or the partnership you
               want to build. We will reply with a practical next step.
             </p>
           </div>

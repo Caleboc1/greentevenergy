@@ -20,8 +20,7 @@ export default function PageHero({
           <div className="lg:pb-2">
             <p className="max-w-lg text-base leading-7 text-muted">{intro}</p>
             <div className="mt-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-muted">
-              <span className="h-px w-10 bg-ink/30" />
-              Abuja, Nigeria
+            
             </div>
           </div>
         </div>

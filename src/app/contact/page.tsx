@@ -40,7 +40,7 @@ export default function Contact() {
             <span className="text-moss">matters.</span>
           </>
         }
-        intro="Tell us about the space you need to power, or the partnership you want to build. Greentev handles enquiries and will reply with a practical next step."
+        intro="Tell us about the sector you need to power, or the partnership you want to build. Greentev handles enquiries and will reply with a practical next step."
       />
 
       <section className="py-16 md:py-24">
