@@ -5,18 +5,11 @@ import { Logo } from "./logo";
 const explore = [
   { href: "/about", label: "About us" },
   { href: "/sectors", label: "Sectors" },
-  { href: "/systems", label: "Systems" },
-  { href: "/projects", label: "Projects" },
-  { href: "/contact", label: "Contact" },
+  { href: "/how", label: "How we work" },
+  { href: "/impact", label: "Our impact" },
 ];
 
-const sectors = [
-  { href: "/sectors#healthcare", label: "Healthcare" },
-  { href: "/sectors#agriculture", label: "Agriculture" },
-  { href: "/sectors#education", label: "Education" },
-  { href: "/sectors#markets", label: "Markets & trade" },
-  { href: "/sectors#businesses", label: "Small businesses" },
-];
+
 
 export default function SiteFooter() {
   return (
@@ -87,21 +80,6 @@ export default function SiteFooter() {
             </ul>
           </nav>
 
-          <nav aria-label="Sectors">
-            <p className="eyebrow text-lime">Sectors</p>
-            <ul className="mt-5 space-y-3 text-sm">
-              {sectors.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-cream/70 transition-colors hover:text-cream"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
 
           <div>
             <p className="eyebrow text-lime">Contact</p>
