@@ -169,26 +169,7 @@ export default function Sectors() {
         </div>
       </section>
 
-      <section className="py-20 md:py-24">
-        <div className="container-wide grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-center">
-          <Reveal>
-            <p className="eyebrow text-moss">Start with a conversation</p>
-            <h2 className="mt-4 display text-4xl md:text-5xl">
-              Not sure which sector fits?
-            </h2>
-            <p className="mt-5 max-w-lg text-base leading-7 text-muted">
-              Tell us what you run and what needs to stay on. We will help you
-              work out the right system and the right next step.
-            </p>
-          </Reveal>
-          <Reveal delay={100}>
-            <Link href="/contact" className="btn btn-primary text-lg">
-              Talk to us
-              <Icon name="arrow" className="h-4 w-4" />
-            </Link>
-          </Reveal>
-        </div>
-      </section>
+    
     </>
   );
 }

@@ -341,35 +341,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="bg-ink py-20 text-cream md:py-24">
-        <div className="container-wide grid gap-10 lg:grid-cols-[1.2fr_.8fr] lg:items-center">
-          <Reveal>
-            <p className="eyebrow text-lime">Let&apos;s talk</p>
-            <h2 className="mt-4 display text-4xl md:text-6xl">
-              Start with a conversation.
-            </h2>
-            <p className="mt-5 max-w-xl text-cream/65">
-              Tell us what you need to power. We will help you work out what
-              should come next.
-            </p>
-          </Reveal>
-          <Reveal delay={100} className="flex flex-col items-start gap-4 lg:items-end">
-            <Link href="/contact" className="btn btn-lime text-lg">
-              Contact us
-              <Icon name="arrow" className="h-4 w-4" />
-            </Link>
-            <div className="flex flex-col gap-2 text-sm text-cream/60 lg:items-end">
-              <span>{site.phoneDisplay}</span>
-              <a
-                href="mailto:abdullahianuoluwapo@yahoo.com"
-                className="hover:text-cream"
-              >
-                abdullahianuoluwapo@yahoo.com
-              </a>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+   
     </>
   );
 }
