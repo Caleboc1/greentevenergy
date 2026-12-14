@@ -223,14 +223,10 @@ export default function Home() {
                                           </span>
                                         ))}
                                       </div>
-                                      <p className="mt-5 text-sm font-semibold leading-6 text-cream/90">
-                                        {sector.summary}
-                                      </p>
+                                     
                                     </div>
                                     <div className="relative mt-8 border-t border-cream/25 pt-4">
-                                      <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-cream/70">
-                                        What we deliver
-                                      </p>
+                                    
                                       <p className="mt-1 text-sm font-bold leading-6 text-cream">
                                         {sector.delivers}
                                       </p>
