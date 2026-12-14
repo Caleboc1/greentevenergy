@@ -8,7 +8,7 @@ import { site } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Anuoluwapo Abdullahi at Greentev Energy for a system quote, a project discussion or a partnership enquiry.",
+    "Contact Greentev Energy for a system quote, a project discussion or a partnership enquiry.",
 };
 
 const nextSteps = [
@@ -40,17 +40,14 @@ export default function Contact() {
             <span className="text-moss">matters.</span>
           </>
         }
-        intro="Tell us about the space you need to power, or the partnership you want to build. Anuoluwapo Abdullahi handles enquiries and will reply with a practical next step."
+        intro="Tell us about the space you need to power, or the partnership you want to build. Greentev handles enquiries and will reply with a practical next step."
       />
 
       <section className="py-16 md:py-24">
         <div className="container-wide grid gap-10 lg:grid-cols-[.9fr_1.1fr] lg:gap-16">
           <Reveal>
             <div className="border border-ink/15 bg-cream/50 p-6 md:p-8">
-              <p className="eyebrow text-moss">Direct contact</p>
-              <p className="mt-6 font-display text-3xl leading-tight">
-                Anuoluwapo Abdullahi
-              </p>
+            
 
               <div className="mt-6 space-y-4 text-sm">
                 <a

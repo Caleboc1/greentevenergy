@@ -33,7 +33,7 @@ npm run build
 ## Content
 
 The site copy is based on the shared ChatGPT brief for Greentev Energy and the
-product brochure. Contact details are Anuoluwapo Abdullahi,
+product brochure.
 abdullahianuoluwapo@yahoo.com, +234 903 474 5418, at 5, Kwaji Close, Maitama,
 FCT, Abuja, Nigeria.
 

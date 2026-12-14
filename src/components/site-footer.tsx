@@ -106,7 +106,6 @@ export default function SiteFooter() {
           <div>
             <p className="eyebrow text-lime">Contact</p>
             <address className="mt-5 not-italic text-sm leading-6 text-cream/70">
-              <span className="block text-cream">Anuoluwapo Abdullahi</span>
               <a
                 href="mailto:abdullahianuoluwapo@yahoo.com"
                 className="block transition-colors hover:text-cream"
