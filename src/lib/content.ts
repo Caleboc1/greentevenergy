@@ -106,7 +106,7 @@ export const sectors1 = [
     summary:
       "Enabling better learning environments and access to digital resources",
     delivers:
-      "Solar and backup power for classrooms, libraries and admin blocks.",
+      "Enabling better learning environments and access to digital resources",
     example: "Learning environments that stay open when the grid does not.",
   },
   {
@@ -130,7 +130,7 @@ export const sectors1 = [
     summary:
       "Workshops, salons, food businesses and micro-factories need dependable power to grow and compete.",
     delivers:
-      "Hybrid systems designed around actual appliance loads and payment plans.",
+      "Powering business operations, productivity and enterprise growth.",
     example: "A practical path from a single load to a fuller production run.",
   },
 ] as const;
