@@ -9,8 +9,8 @@ import { Logo } from "./logo";
 const links = [
   { href: "/about", label: "About" },
   { href: "/sectors", label: "Sectors" },
-  { href: "/systems", label: "Systems" },
-  { href: "/projects", label: "Projects" },
+  { href: "/how", label: "How we work" },
+  { href: "/impact", label: "Our impact" },
 ];
 
 export default function SiteHeader() {
