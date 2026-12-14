@@ -99,7 +99,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="border-t border-line">
+        {/* <div className="border-t border-line">
           <div className="container-wide py-6">
             <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
               <p className="max-w-xl text-sm leading-6 text-muted">
@@ -130,7 +130,7 @@ export default function Home() {
               </div>
             ))}
           </div>
-        </div>
+        </div> */}
       </section>
 
      
