@@ -64,15 +64,7 @@ export default function Home() {
         />
         <div className="container-wide py-14 md:py-20">
           <div className="max-w-4xl rounded-[2rem]  p-8 shadow-sm md:p-12">
-            <Reveal>
-              <p className="eyebrow flex items-center gap-3 text-moss">
-                <span className="relative flex h-2 w-2">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-moss opacity-40" />
-                  <span className="relative inline-flex h-2 w-2 rounded-full bg-moss" />
-                </span>
-              Clean energy for essential services
-              </p>
-            </Reveal>
+         
 
             <Reveal delay={80}>
               <h1 className="mt-6 display text-[2.7rem] leading-[0.98] text-ink sm:text-6xl lg:text-[5.4rem]">
