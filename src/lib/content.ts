@@ -94,7 +94,7 @@ export const sectors1 = [
     summary:
       "Farms and agro-processing need reliable power for irrigation, cold storage, milling and post-harvest losses.",
     delivers:
-      "Systems sized to pumps, cold storage and processing loads.",
+      "Strengthening food production, farm productivity and livelihoods",
     example: "Productive capacity that supports food systems and rural livelihoods.",
   },
   {
@@ -104,7 +104,7 @@ export const sectors1 = [
     icon: "school" as const,
     sdgs: ["SDG 4", "SDG 7"],
     summary:
-      "Schools need light, computing and learning tools after dark, and resilient power throughout the term.",
+      "Enabling better learning environments and access to digital resources",
     delivers:
       "Solar and backup power for classrooms, libraries and admin blocks.",
     example: "Learning environments that stay open when the grid does not.",
@@ -118,7 +118,7 @@ export const sectors1 = [
     summary:
       "Markets and trade hubs need power for lighting, cold storage, phones and enterprise activity.",
     delivers:
-      "Modular systems for stalls, storage and shared infrastructure.",
+      "Supporting enterprise, trading activities and economic opportunities",
     example: "Commercial spaces that keep trading through unreliable grid hours.",
   },
   {
