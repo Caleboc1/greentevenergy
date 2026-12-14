@@ -77,7 +77,7 @@ export default function Home() {
 
             <Reveal delay={140}>
               <p className="mt-7 max-w-xl text-base leading-7 text-muted md:text-lg">
-                Clean energy for the sectors that drive sustainable development
+              <span className="font-bold text-black mb-2">Clean energy for the sectors that drive sustainable development</span>  
                Greentev Energy advances access to clean, reliable and sustainable energy for essential services and productive sectors — including healthcare facilities, farms, schools, markets and small business hubs.
               </p>
             </Reveal>
