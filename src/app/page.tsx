@@ -136,7 +136,7 @@ export default function Home() {
               Without reliable energy, development is constrained.
             </h2>
             <p className="mt-4 max-w-xl text-base leading-7 text-muted">
-              Across Nigeria, energy challenges affect healthcare delivery,
+              Across Africa, energy challenges affect healthcare delivery,
               agricultural productivity, education, business, livelihoods and
               economic opportunities. Access to clean, reliable and sustainable
               energy is fundamental to sustainable development.
