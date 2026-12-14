@@ -9,7 +9,7 @@ const partnershipCard = {
   index: "06",
   name: "Partnerships",
   icon: "globe" as const,
-  sdgs: ["SDG 8", "SDG 9", "SDG 17"],
+  sdgs: ["SDG 17"],
   summary:
     "Corporate partners, government institutions, development organisations, foundations and technical providers.",
   delivers: "Different partners. One shared purpose.",
