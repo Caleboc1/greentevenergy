@@ -102,7 +102,7 @@ export default function SiteFooter() {
 
         <div className="flex flex-col gap-3 border-t border-cream/15 py-6 text-cream/45 md:flex-row md:items-center md:justify-between">
           <p>© 2026 Greentev Energy. All rights reserved.</p>
-          <p>Abuja, Nigeria · Built for impact.</p>
+          <p> Built for impact.</p>
         </div>
       </div>
     </footer>
