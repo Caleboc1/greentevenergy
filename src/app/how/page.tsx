@@ -302,35 +302,7 @@ export default function Systems() {
         </div>
       </section>
 
-      <section className="bg-ink py-20 text-cream md:py-24">
-        <div className="container-wide grid gap-10 lg:grid-cols-[1.2fr_.8fr] lg:items-center">
-          <Reveal>
-            <p className="eyebrow text-lime">Get a quote</p>
-            <h2 className="mt-4 display text-4xl md:text-6xl">
-              Tell us what you need to run.
-            </h2>
-            <p className="mt-5 max-w-xl text-cream/65">
-              Share your appliances and rough usage, and we will discuss the
-              right configuration and payment option for you.
-            </p>
-          </Reveal>
-          <Reveal delay={100} className="flex flex-col items-start gap-4 lg:items-end">
-            <Link href="/contact" className="btn btn-lime text-lg">
-              Request a quote
-              <Icon name="arrow" className="h-4 w-4" />
-            </Link>
-            <div className="flex flex-col gap-2 text-sm text-cream/60 lg:items-end">
-              <span>Abuja, Nigeria</span>
-              <a
-                href="tel:+2349034745418"
-                className="hover:text-cream"
-              >
-                +234 903 474 5418
-              </a>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      
     </>
   );
 }
