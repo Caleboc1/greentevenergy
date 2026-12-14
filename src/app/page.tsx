@@ -310,7 +310,7 @@ export default function Home() {
         </div>
       </section> */}
 
-      <section className="bg-paper-2/40 py-20 md:py-28">
+      {/* <section className="bg-paper-2/40 py-20 md:py-28">
         <div className="container-wide">
           <div className="grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-center">
             <Reveal>
@@ -377,9 +377,9 @@ export default function Home() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section> */}
 
-      <section className="py-20 md:py-28">
+      {/* <section className="py-20 md:py-28">
         <div className="container-wide">
           <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-end">
             <Reveal>
@@ -457,9 +457,10 @@ export default function Home() {
             </div>
           </Reveal>
         </div>
-      </section>
+      </section> */}
 
-      <section className="border-y border-line bg-paper-2/50 py-16 md:py-20">
+{/* to take somewhere else */}
+      {/* <section className="border-y border-line bg-paper-2/50 py-16 md:py-20">
         <div className="container-wide grid gap-8 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
           <Reveal>
             <h2 className="mt-4 display text-4xl md:text-5xl">
@@ -504,9 +505,9 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
-      <section className="bg-white">
+      {/* <section className="bg-white">
         <div className="container-wide py-20 md:py-24">
           <div className="grid gap-10 lg:grid-cols-[1.2fr_.8fr] lg:items-center">
             <Reveal>
@@ -542,7 +543,7 @@ export default function Home() {
             </Reveal>
           </div>
         </div>
-      </section>
+      </section> */}
     </>
   );
 }
