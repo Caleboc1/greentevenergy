@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import PageHero from "@/components/page-hero";
 import Reveal from "@/components/reveal";
 
@@ -12,18 +13,22 @@ const steps = [
   {
     title: "Mobilise",
     text: "Connect resources and strategic partners.",
+    image: "/images/mobilise.jpg",
   },
   {
     title: "Develop",
     text: "Identify and structure impactful projects.",
+    image: "/images/develop.jpg",
   },
   {
     title: "Deliver",
     text: "Coordinate clean-energy implementation.",
+    image: "/images/deliver.jpg",
   },
   {
     title: "Measure",
     text: "Track outcomes and demonstrate impact.",
+    image: "/images/measure.jpg",
   },
 ];
 
@@ -41,12 +46,25 @@ export default function HowWeWork() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((step, index) => (
               <Reveal key={step.title} delay={index * 60}>
-                <div className="h-full border-t-2 border-ink pt-4">
-                  <p className="font-mono text-xs text-muted">0{index + 1}</p>
-                  <h2 className="mt-4 font-display text-3xl leading-tight">
-                    {step.title}
-                  </h2>
-                  <p className="mt-3 text-sm leading-6 text-muted">{step.text}</p>
+                <div className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white">
+                  <div className="relative aspect-video w-full overflow-hidden">
+                    <Image
+                      src={step.image}
+                      alt={step.title}
+                      fill
+                      sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="flex-1 p-5">
+                    <p className="font-mono text-xs text-muted">0{index + 1}</p>
+                    <h2 className="mt-3 font-display text-2xl leading-tight">
+                      {step.title}
+                    </h2>
+                    <p className="mt-2 text-sm leading-6 text-muted">
+                      {step.text}
+                    </p>
+                  </div>
                 </div>
               </Reveal>
             ))}
