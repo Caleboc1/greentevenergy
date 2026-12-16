@@ -36,6 +36,29 @@ export default function About() {
           </p>
         </Reveal>
 
+        <section className="mt-16 rounded-3xl border border-line bg-paper-2/40 p-8 md:p-12">
+          <Reveal>
+            <p className="eyebrow text-moss">Our programme</p>
+            <h2 className="mt-4 display text-3xl leading-tight md:text-5xl">
+              Productive SDG Energy Access Programme
+            </h2>
+            <div className="mt-6 max-w-3xl space-y-5 text-base leading-7 text-muted md:text-lg">
+              <p>
+                Mobilising partnerships and resources to deliver clean-energy
+                solutions across essential services and productive sectors.
+              </p>
+              <p>
+                These are more than energy interventions. They are investments
+                in people, productivity, environmental sustainability and
+                economic development.
+              </p>
+            </div>
+            <p className="mt-8 max-w-3xl font-display text-2xl italic leading-snug text-moss md:text-3xl">
+              Clean energy. Productive sectors. Measurable development impact.
+            </p>
+          </Reveal>
+        </section>
+
         <Reveal delay={100}>
           <div className="relative mt-12 overflow-hidden rounded-3xl border border-line">
             <Image
