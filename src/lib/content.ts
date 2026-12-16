@@ -80,7 +80,7 @@ export const sectors1 = [
     icon: "clinic" as const,
     sdgs: ["SDG 3", "SDG 7"],
     summary:
-      "Clinics, maternity and community health centres need power that keeps vaccines cold, lights treatment rooms and runs diagnostics.",
+      "Clinics, maternity and community health centres need power that keeps vaccines cold, lights, treatment rooms, and runs diagnostics.",
     delivers:
       "Supporting better healthcare delivery and the preservation of life",
     example: "EM-ONE: reliable, renewable power for 13 Nigerian health centres.",

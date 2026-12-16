@@ -126,10 +126,27 @@ export default function Home() {
         </div> */}
       </section>
 
-     
+            <section className="border-b border-line bg-ink py-16 md:py-20">
+              <div className="container-wide">
+                <p className="eyebrow text-lime">Greentev First Cut</p>
+                <div className="mt-6 overflow-hidden rounded-3xl border border-cream/15">
+                  <video
+                    className="aspect-video w-full object-cover"
+                    controls
+                    preload="metadata"
+                    poster="/images/galadimawa.jpg"
+                  >
+                    <source src="/videos/greentev-firstcut.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+            </section>
 
-      <section className="border-b border-line py-16 md:py-20">
-        <div className="container-wide grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-center">
+    
+
+            <section className="border-b border-line py-16 md:py-20">
+              <div className="container-wide grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-center">
           <Reveal>
             <p className="eyebrow text-moss">The challenge</p>
             <h2 className="mt-4 display text-4xl md:text-5xl">

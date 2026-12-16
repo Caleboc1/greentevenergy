@@ -4,10 +4,10 @@ import { useState } from "react";
 import { Icon } from "./icons";
 
 const topics = [
-  "Home or business system",
-  "Health or institutional project",
+  "Project development",
+  "Funding",
   "Partnership",
-  "General enquiry",
+  "General Enquiry",
 ] as const;
 
 export default function ContactForm() {
@@ -16,7 +16,7 @@ export default function ContactForm() {
     organisation: "",
     email: "",
     phone: "",
-    topic: "Home or business system",
+    topic: "Project development",
     message: "",
   });
   const [errors, setErrors] = useState<Record<string, string>>({});

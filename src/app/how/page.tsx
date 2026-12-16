@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import PageHero from "@/components/page-hero";
 import Reveal from "@/components/reveal";
 
 export const metadata: Metadata = {
-  title: "How we work",
+  title: "Our Approach",
   description:
     "From partnerships to measurable impact: how we mobilise, develop, deliver and measure clean-energy projects.",
 };
@@ -35,11 +34,16 @@ const steps = [
 export default function HowWeWork() {
   return (
     <>
-      <PageHero
-        eyebrow="Our approach"
-        title="How we work"
-        intro="From partnerships to measurable impact."
-      />
+      <section className="border-b border-line bg-white py-20 md:py-28">
+        <div className="container-wide text-center">
+          <h1 className="font-display text-4xl font-bold text-ink md:text-6xl">
+            Our Approach
+          </h1>
+          <p className="mx-auto mt-4 max-w-3xl text-lg font-bold leading-8 text-muted md:text-2xl">
+            From partnerships to measurable impact.
+          </p>
+        </div>
+      </section>
 
       <section className="py-16 md:py-24">
         <div className="container-wide">

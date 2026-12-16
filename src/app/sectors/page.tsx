@@ -4,7 +4,7 @@ import Link from "next/link";
 import PageHero from "@/components/page-hero";
 import Reveal from "@/components/reveal";
 import { Icon } from "@/components/icons";
-import { sectors } from "@/lib/content";
+import { sectors1 } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Sectors",
@@ -39,10 +39,10 @@ export default function Sectors() {
   return (
     <>
       <PageHero
-        eyebrow="01 — Sectors"
+        eyebrow="Sectors"
         title={
           <>
-            Five sectors. One <span className="text-moss">energy logic.</span>
+            Five Focus Areas. One <span className="text-moss">Energy Logic.</span>
           </>
         }
         intro="We focus on the facilities and enterprises that sustain lives, livelihoods and economic activity. Each sector has a different load and risk — but the same goal: reliable power that lets the work continue."
@@ -66,7 +66,7 @@ export default function Sectors() {
         </div>
       </section>
 
-      {sectors.map((sector) => (
+      {sectors1.map((sector) => (
         <section
           key={sector.id}
           id={sector.id}
@@ -74,9 +74,6 @@ export default function Sectors() {
         >
           <div className="container-wide grid gap-8 lg:grid-cols-[.65fr_1.35fr] lg:gap-16">
             <Reveal className="lg:sticky lg:top-28 lg:self-start">
-              <p className="font-display text-7xl leading-none text-paper-2 md:text-8xl">
-                {sector.index}
-              </p>
               <p className="eyebrow text-moss mt-4">
                 {sector.sdgs.join(" · ")}
               </p>

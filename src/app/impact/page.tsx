@@ -28,15 +28,26 @@ export default function Impact() {
           </Reveal>
 
           <Reveal delay={100}>
-            <div className="relative mt-10 overflow-hidden rounded-3xl border border-line">
-              <Image
-                src="/images/impact.jpg"
-                alt="Clean energy supporting productive sectors and communities"
-                width={1600}
-                height={1000}
-                sizes="(min-width: 1024px) 900px, 100vw"
-                className="h-80 w-full object-cover md:h-[560px]"
-              />
+            <div className="mt-10 grid gap-4 sm:grid-cols-2">
+              {[
+                { src: "/images/galadimawa.jpg", alt: "Galadimawa Public Health Centre" },
+                { src: "/images/galadimawa-2.jpg", alt: "Galadimawa Public Health Centre" },
+                { src: "/images/godspower-farma.jpg", alt: "Godspower Farma, Lagos" },
+                { src: "/images/godspower-farma-2.jpg", alt: "Godspower Farma, Lagos" },
+              ].map((image) => (
+                <div
+                  key={image.src}
+                  className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line"
+                >
+                  <Image
+                    src={image.src}
+                    alt={image.alt}
+                    fill
+                    sizes="(min-width: 640px) 50vw, 100vw"
+                    className="object-cover"
+                  />
+                </div>
+              ))}
             </div>
           </Reveal>
 
