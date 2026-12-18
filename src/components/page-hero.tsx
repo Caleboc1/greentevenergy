@@ -13,7 +13,7 @@ export default function PageHero({
         <div className="grid gap-8 lg:grid-cols-[1.2fr_.8fr] lg:items-end">
           <div>
             <p className="eyebrow text-moss">{eyebrow}</p>
-            <h1 className="mt-5 display text-5xl leading-[0.98] md:text-7xl">
+            <h1 className="mt-5 display text-5xl leading-[0.98] md:text-7xl ">
               {title}
             </h1>
           </div>

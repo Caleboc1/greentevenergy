@@ -33,7 +33,7 @@ export default function Contact() {
   return (
     <>
       <PageHero
-        eyebrow="03 — Contact"
+        eyebrow=""
         title={
           <>
             Let&apos;s power what{" "}
@@ -103,31 +103,6 @@ export default function Contact() {
           <Reveal delay={100}>
             <ContactForm />
           </Reveal>
-        </div>
-      </section>
-
-      <section className="border-t border-line bg-paper-2/40 py-16">
-        <div className="container-wide">
-          <Reveal>
-            <p className="eyebrow text-moss">What happens next</p>
-            <h2 className="mt-4 display text-4xl md:text-5xl">
-              A clear, low-pressure path.
-            </h2>
-          </Reveal>
-
-          <ol className="mt-10 grid gap-4 md:grid-cols-3">
-            {nextSteps.map((step, index) => (
-              <Reveal key={step.title} delay={index * 70}>
-                <li className="h-full border-t-2 border-ink pt-4">
-                  <p className="font-mono text-xs text-muted">{step.index}</p>
-                  <h2 className="mt-4 font-display text-2xl">{step.title}</h2>
-                  <p className="mt-3 text-sm leading-6 text-muted">
-                    {step.text}
-                  </p>
-                </li>
-              </Reveal>
-            ))}
-          </ol>
         </div>
       </section>
     </>

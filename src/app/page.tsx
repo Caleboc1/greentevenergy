@@ -128,7 +128,7 @@ export default function Home() {
 
             <section className="border-b border-line bg-ink py-16 md:py-20">
               <div className="container-wide">
-                <p className="eyebrow text-lime">Greentev First Cut</p>
+                {/* <p className="eyebrow text-lime">Greentev First Cut</p> */}
                 <div className="mt-6 overflow-hidden rounded-3xl border border-cream/15">
                   <video
                     className="aspect-video w-full object-cover"

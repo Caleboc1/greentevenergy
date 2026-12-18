@@ -45,26 +45,10 @@ export default function Sectors() {
             Five Focus Areas. One <span className="text-moss">Energy Logic.</span>
           </>
         }
-        intro="We focus on the facilities and enterprises that sustain lives, livelihoods and economic activity. Each sector has a different load and risk — but the same goal: reliable power that lets the work continue."
-      />
+        intro=""
+       />
 
-      <section className="border-b border-line py-16">
-        <div className="container-wide grid gap-6 md:grid-cols-3">
-          {principles.map((item, index) => (
-            <Reveal key={item.title} delay={index * 70}>
-              <div className="h-full border-t-2 border-ink pt-4">
-                <p className="font-mono text-xs text-muted">
-                  {String(index + 1).padStart(2, "0")}
-                </p>
-                <h2 className="mt-4 font-display text-2xl leading-tight">
-                  {item.title}
-                </h2>
-                <p className="mt-3 text-sm leading-6 text-muted">{item.text}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </section>
+
 
       {sectors1.map((sector) => (
         <section
